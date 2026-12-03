@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vk2610"><img src="https://www.gitskins.com/api/section/hero?username=vk2610&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145599233%3Fu%3Da21e06f77b3b5c604112380cd135e2b46fdcf015%26v%3D4" alt="vk2610 hero visual" /></a>
 </p>
 
-**Vedant Kumbhar** · Backend or systems engineer
+**Vedant Kumbhar** · Fullstack Developer
 
 ## Operating principles
 
