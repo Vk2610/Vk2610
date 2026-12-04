@@ -26,7 +26,6 @@ Full Stack Developer | React | Node.js | TypeScript | MySQL | Python
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=vk2610&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145599233%3Fu%3Da21e06f77b3b5c604112380cd135e2b46fdcf015%26v%3D4" alt="vk2610 stats visual" />
 </p>
-
 <p><code>985 contributions</code> · <code>15 day streak</code></p>
 
 ## Infrastructure shipped
